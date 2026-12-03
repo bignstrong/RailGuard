@@ -26,7 +26,9 @@ export default function Homepage() {
       <Hero />
       <Sections>
         <BasicSection
-          image={<Image src="/webp/FilterInfografika.webp" alt="Схема работы фильтра высокого давления" width={512} height={512} />}
+          image={
+            <Image src="/webp/filter-kit-e85b5d09.webp" alt="Корпус фильтра RailGuard и два сменных картриджа" width={512} height={512} />
+          }
           title="Фильтр высокого давления — надёжная защита топливной системы"
           overTitle="Для двигателей Common Rail"
         >

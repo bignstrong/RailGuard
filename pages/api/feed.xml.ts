@@ -39,7 +39,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
       price: site.products['cr-10-cartridge'].price,
       oldPrice: site.products['cr-10-cartridge'].oldPrice,
       categoryId: 1,
-      picture: 'https://railguard.ru/webp/element_2.webp',
+      picture: 'https://railguard.ru/webp/cr-10-159c1323.webp',
       description:
         'Сменный фильтрующий элемент для корпуса RailGuard. Рекомендуемый интервал замены — каждые 30 000 км или при замене топливного фильтра.',
       vendor: 'RailGuard',

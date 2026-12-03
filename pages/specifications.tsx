@@ -23,7 +23,7 @@ export const SPEC_SECTIONS = [
   {
     id: 'filter-element',
     title: 'Фильтрующий элемент',
-    images: ['/webp/element_2.webp', '/webp/element.webp', '/webp/element_3.webp'],
+    images: ['/webp/cr-10-159c1323.webp', '/webp/element.webp', '/webp/element_3.webp'],
     specs: [
       ['Тип системы', 'Common Rail'],
       ['Фильтрующий материал', 'фильтровальная бумага с задерживающей способностью ≥ 8-12мкм'],
