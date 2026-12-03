@@ -47,7 +47,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
       warranty: true,
       salesNotes: 'Бесплатная доставка от 5000₽',
       params: [
-        { name: 'Тонкость фильтрации', value: '8-12 мкм' },
+        { name: 'Фильтрующий материал', value: 'фильтровальная бумага с задерживающей способностью ≥ 8-12мкм' },
         { name: 'Ресурс', value: '30 000 км' },
         { name: 'Совместимость', value: 'Корпус RailGuard' },
       ],
